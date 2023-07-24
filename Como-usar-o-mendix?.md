@@ -1,4 +1,4 @@
-**## # Como expor um EndPoint ?**
+**### Como expor um EndPoint ?**
 
 Caso a implementação faça apenas uma consulta no banco de dados, cria-se apenas as estruturas de GESTÃO e de GATEWAY.
 
